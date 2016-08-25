@@ -1,5 +1,5 @@
 Right now, the popcorn-editor and archive/IA integration <=> goes like...
-* person makes a project with archive.org/pop/editor.html
+* person makes a project with https://archive.org/pop/editor.html
 * person hits project save button (after making title and being IA logged in)
 * popcorn code POSTs JSON of project to IA, where the IA user account related cookies are seen
 * IA side makes new item, dumps in JSON to it, looks for a referenced thumbnail in the project, grabs it, sticks it in item, does some other IA metadata setup (eg: setting subject keywords, collection should be in, etc.)
